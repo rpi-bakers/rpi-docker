@@ -12,6 +12,7 @@ GIT_REPO_URL=https://github.com/rpi-bakers/${REPO_NAME}.git
 # DL_DIR: Resources needed for building downloaded from the internet will be stored here.
 SSTATE_DIR="/srv/yocto/sstate-cache"
 DL_DIR="/srv/yocto/downloads"
+BB_HASHSERVE_DB_DIR="/srv/yocto/hashserv"
 
 ###############################################################################
 # Docker

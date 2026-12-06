@@ -22,5 +22,6 @@ docker run -it --rm \
     --volume "${DOCKER_WORKDIR}":"${DOCKER_WORKDIR}" \
     --volume "${SSTATE_DIR}":"${SSTATE_DIR}" \
     --volume "${DL_DIR}":"${DL_DIR}" \
+    --volume "${BB_HASHSERVE_DB_DIR}":"${BB_HASHSERVE_DB_DIR}" \
     "${DOCKER_IMAGE_TAG}" \
     "/bin/bash" -c "cd ${DOCKER_WORKDIR}/${REPO_NAME} && exec /bin/bash"
